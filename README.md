@@ -1,2 +1,10 @@
-# nexus-forge-0mat
+# Iris Lab
+
 make me a generic todo-app in node js
+
+## Getting started
+
+```bash
+npm install
+npm start
+```
